@@ -1,0 +1,118 @@
+.pagination-wrapper {
+  margin-top: 4rem;
+}
+
+@media screen and (min-width: 990px) {
+  .pagination-wrapper {
+    margin-top: 5rem;
+  }
+}
+
+.pagination__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pagination__list > li {
+  flex: 1 0 32px;
+  max-width: 32px;
+}
+
+.pagination__list > li:not(:last-child) {
+  margin-right: 8px;
+}
+.show-active {
+  background-color: transparent !important;
+}
+
+li .pagination__item-arrow {
+    color: rgb(var(--color-foreground));
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 32px;
+    width: 100%;
+    padding: 0;
+    text-decoration: none;
+    width: 32px;
+    background: #919EAB;
+    border-radius: 5px;
+    opacity: 1 ;
+}
+
+.pagination__item {
+  width: 32px;
+    height: 32px;
+    background-color: transparent;
+    border: 1px solid;
+    border-radius: 5px;
+    text-decoration: none;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    border-color: #dfe3e8;
+    font-family: Funnel Display;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+
+}
+
+
+
+a.pagination__item:hover::after {
+  height: 0.1rem;
+}
+
+.pagination__item .icon-caret {
+  height: 0.6rem;
+}
+
+.pagination__item--current {
+  background-color: #6D2500;
+    color: white;
+
+}
+
+.pagination__item--current::after {
+  height: 0.1rem;
+}
+
+/* .pagination__item--current::after,
+.pagination__item:hover::after {
+  content: '';
+  display: block;
+  width: 2rem;
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: currentColor;
+} */
+
+.pagination__item--next .icon {
+  margin-left: -0.2rem;
+  transform: rotate(90deg);
+}
+
+.pagination__item--next:hover .icon {
+  transform: rotate(90deg) scale(1.07);
+}
+
+.pagination__item--prev .icon {
+  margin-right: -0.2rem;
+  transform: rotate(-90deg);
+}
+
+.pagination__item--prev:hover .icon {
+  transform: rotate(-90deg) scale(1.07);
+}
+
+.pagination__item-arrow:hover::after {
+  display: none;
+}

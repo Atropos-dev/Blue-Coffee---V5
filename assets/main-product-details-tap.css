@@ -1,0 +1,97 @@
+.product-tab-panel {
+  padding: 20px 21px;
+  border: 1px solid #0A212F1A;
+  border-radius: 10px;
+}
+
+.product-tab-panel .title {
+  font: 600 18px "Funnel Display";
+  color: #0a212f;
+}
+
+.product-tab-panel .content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 21px;
+  padding: 31px 0 10px;
+  
+  @media (max-width: 650px) {
+  grid-template-columns: 1fr;
+  }
+}
+
+.content .item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 400 14px/1 "Funnel Display";
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 21px;
+}
+
+.content .item .subtitle {
+  color: rgba(10, 33, 47, 0.5);
+  font-family: Funnel Display;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+}
+
+.content .item .text {
+  color: #0a212f;
+}
+
+@media (min-width: 750px) {
+  .content .item:nth-last-child(-n+2) {
+    border: none;
+    padding-bottom: 0;
+  }
+}
+.main-product-details-tab__container {
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+}
+
+.product-tabs {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid rgba(10, 33, 47, 0.2);
+  border-radius: 10px;
+  max-width: fit-content;
+  background: #f9f9f9;
+}
+
+.product-tabs button {
+  padding: 10px 0;
+  width: 200px;
+  text-align: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font: 500 14px/1 "Funnel Display";
+  color: #0a212f;
+}
+
+.product-tabs__button.is-active {
+  background: #6d2500;
+  color: white;
+  border-radius: 5px;
+}
+
+@media (max-width: 750px) {
+  .content .item:last-child {
+    border: none;
+    padding-bottom: 0;
+  }
+  .product-tab-panel {
+    padding: 10px;
+  }
+  .product-tab-panel .content {
+    padding: 15px 0;
+  }
+  .content .item {
+    padding-bottom: 10px;
+  }
+}

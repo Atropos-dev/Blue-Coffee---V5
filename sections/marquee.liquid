@@ -1,0 +1,88 @@
+{%  style  %} 
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: {{ section.settings.bg }};
+  color: #fff;
+  white-space: nowrap;
+}
+
+.marquee__inner {
+  display: inline-flex;
+  gap: 60px;
+  animation: marquee-scroll 15s linear infinite;
+  padding: 5px 0;
+}
+.marquee__inner span {
+  font-family: Funnel Display;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28;
+}
+
+.marquee:hover .marquee__inner {
+  animation-play-state: paused;
+}
+
+.marquee__inner {
+  animation-direction: reverse;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+{% endstyle %}
+
+<div class="marquee">
+  <div class="marquee__inner">
+    {% for i in (1..5) %}
+      {% for block in section.blocks %}
+        <span>{{ block.settings.text }}</span>
+      {% endfor %}
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Infinite Marquee",
+  "settings": [
+    {
+      "type": "color_background",
+      "id": "bg",
+      "label": "Marquee Background Color",
+      "default": "#976A3E"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#fff"
+    },
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Marquee item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Free Shipping Worldwide"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Infinite Marquee"
+    }
+  ]
+}
+{% endschema %}

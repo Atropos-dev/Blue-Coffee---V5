@@ -1,0 +1,58 @@
+.favorite {
+    background-color: #F7F2EF;
+}
+
+.favorite--container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    position: relative;
+}
+
+.favorite-title {
+    font-family: Funnel Display;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #0A212F;
+}
+
+.favorite-content {
+    font-family: Funnel Display;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #0A212F;
+}
+
+.favorite-btn a {
+    font-family: Funnel Display;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+    padding: 10px 27.5px;
+    border: 1px solid white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.favorite-img {
+    border-radius: 16px;
+    position: absolute;
+}
+
+.favorite-img img {
+    display: block;
+}

@@ -1,0 +1,197 @@
+.c-image-banner__container {
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    height: 800px;
+}
+
+.c-image-banner__container .c-image-banner__media--left {
+    width: 50%;
+    height: 100%;
+}
+
+.c-image-banner__container .c-image-banner__media--right {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform 700ms ease, opacity 700ms ease;
+}
+
+.c-image-banner__container.is-loaded .c-image-banner__media--right {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.c-image-banner__container .c-image-banner__media--left img {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: transform 700ms ease, opacity 700ms ease;
+}
+
+.c-image-banner__container.is-loaded .c-image-banner__media--left img {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.c-image-banner__media--right img {
+    display: block;
+}
+
+.c-image-banner__container .c-image-banner__media--third {
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+
+.c-image-banner__container .c-image-banner__media--third img {
+    height: 100%;
+    display: block;
+}
+
+.c-image-banner__container .c-image-banner__media--left img {
+    display: block;
+    height: 100%;
+}
+
+.c-image-banner__container .c-image-banner__content {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 50px;
+    padding: 0;
+}
+
+.c-collection {
+    width: 33%;
+}
+
+.c-image-banner__container .productItemSwiper {
+    padding: 0 45px;
+}
+
+.c-image-banner__container .productItemSwiper img {
+    width: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.c-image-banner__container .productItemSwiper .swiper-slide {
+    border-radius: 50px;
+    background: white;
+    aspect-ratio: 1;
+}
+
+.c-image-banner__container .mainProductSwiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+}
+
+.c-image-banner__container .mainProductSwiper {
+    margin-bottom: 20px;
+}
+
+.mainProductSwiper {
+    width: 100%;
+    position: relative;
+    border-radius: 200px 200px 0 0;
+    border: 4px solid #A1764A;
+    background: #fff;
+    box-sizing: border-box;
+    aspect-ratio: 0.65;
+}
+
+.mainProductSwiper .swiper-wrapper {
+    padding-top: 28%;
+    height: 80%;
+}
+
+.mainProductSwiper::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    right: 11px;
+    bottom: 0;
+    left: 11px;
+    border-radius: 200px 200px 0 0;
+    border: 4px solid #A1764A;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.mainProductSwiper::after {
+    content: "";
+    position: absolute;
+    left: -6px;
+    right: -6px;
+    bottom: -6px;
+    height: 50px;
+    background: #A1764A;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    clip-path: polygon(5% 0%, 95% 0%, 100% 100%, 0% 100%);
+}
+
+.productItemSwiper .swiper-slide-thumb-active {
+    border: 4px solid #A1764A !important;
+}
+
+.productItemSwiper .swiper-slide {
+    border: 4px solid #fff;
+}
+
+.c-image-banner p {
+    margin: 0;
+}
+
+.c-image-banner__container .text {
+    overflow-wrap: anywhere;
+    width: 30%;
+}
+
+.c-image-banner__container .text .title p {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 750px) {
+    .c-image-banner__container {
+        aspect-ratio: 1;
+        width: 100%;
+        height: auto;
+    }
+    .c-image-banner__container .c-image-banner__media--right {
+        display: none;
+    }
+    .c-image-banner__container .c-image-banner__media--right {
+        display: none;
+    }
+    .c-image-banner__container .c-image-banner__content {
+        flex-direction: column;
+        width: 100%;
+    }
+    .c-image-banner__container .c-image-banner__media--left {
+        width: 100%;
+    }
+    .c-image-banner__container .c-image-banner__media--left img {
+        width: 100%;
+    }
+    .c-image-banner__container .text {
+        display: none;
+    }
+    .c-image-banner__container .productItemSwiper {
+        padding: 0 10px;
+    }
+    .c-image-banner__container .productItemSwiper img {
+        width: 20px;
+    }
+}

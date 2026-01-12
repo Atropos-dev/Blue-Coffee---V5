@@ -1,0 +1,177 @@
+{{ 'c-featured-product.css' | asset_url | stylesheet_tag }}
+
+{%- assign product = section.settings.product -%}
+
+{%- style -%}
+.section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+}
+.c-featured-product-{{ section.id }} {
+  background-image: url('{{ section.settings.image | img_url: 'master' }}');
+  background-size: cover;
+  position: relative;
+}
+.c-featured-product-{{ section.id }}:after {
+    content: '';
+    background-color: {{ section.settings.bg_color }};
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+}
+{% if section.settings.swap_img_info %}
+.c-featured-product-{{ section.id }} .c-featured-product--container {
+  flex-direction: row;
+  padding: 0 150px;
+}
+{% else %} 
+.c-featured-product-{{ section.id }} .c-featured-product--container {
+  flex-direction: row-reverse;
+}
+{% endif %}
+
+
+
+@media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  
+}
+
+@media (max-width: 750px) {
+  .c-featured-product-{{ section.id }} .c-featured-product--container {
+    padding: 0 40px;
+    flex-direction: column;
+  }
+}
+{%- endstyle -%}
+
+<div class="section-{{ section.id }}-padding c-featured-product c-featured-product-{{ section.id }}">
+  <div class="c-featured-product--container page-width">
+
+    {% if product %}
+      <div class="product-media">
+        {% if product.featured_image %}
+          <img
+            src="{{ product.featured_image | image_url: width: 240 }}"
+            alt="{{ product.featured_image.alt | escape }}"
+            width="240"
+            height="auto"
+            loading="lazy"
+          >
+        {% endif %}
+      </div>
+
+      <div class="product-info">
+        <span class="product-info-title">{{ product.title }}</span>
+        <span class="product-info-review">{% render 'icon-rating' %}</span>
+        <span class="product-info-description">
+          {{ product.description }}
+        </span>
+
+        {% if section.settings.btn_text %}
+          <div class="product-info-btn">
+            <a href="{{ section.settings.btn_link | default: product.url }}">
+              {{ section.settings.btn_text }}
+            </a>
+            {% render 'icon-arrow' %}
+          </div>
+        {% endif %}
+      </div>
+    {% else %}
+      <p>Please select a product in section settings.</p>
+    {% endif %}
+
+  </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "section",
+  "class": "section-scroll",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Product"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "checkbox",
+      "id": "swap_img_info",
+      "label": "Swap Image and Information",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#000000"
+    },
+    {
+      "type": "header",
+      "content": "Button"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Button Url"
+    },
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom featured Product"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,251 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "c_image_banner_xzQyiN": {
+      "type": "c-image-banner",
+      "blocks": {
+        "text_j4pFyF": {
+          "type": "text",
+          "settings": {
+            "title": "<p>PREMIUMkoshercoffee</p>",
+            "title_font_family": "Phosphate",
+            "title_font_size": 70,
+            "title_font_weight": 400,
+            "title_line_height": "1",
+            "title_case": "uppercase",
+            "title_color": "#efecea",
+            "content": "<p>Perfect blend of beans</p>",
+            "max_width": 190,
+            "content_weight": 400,
+            "content_font_size": 24,
+            "content_color": "#ffffffb3"
+          }
+        },
+        "c_collection_piLrgP": {
+          "type": "c-collection",
+          "settings": {
+            "collection": "frontpage"
+          }
+        },
+        "text_fkHxtD": {
+          "type": "text",
+          "settings": {
+            "title": "<p>Saffron Coffee</p>",
+            "title_font_family": "Funnel Display",
+            "title_font_size": 40,
+            "title_font_weight": 800,
+            "title_line_height": "1",
+            "title_case": "capitalize",
+            "title_color": "#3d2617",
+            "content": "<p>1. Freshly roasted beans for rich, bold flavor<br/><br/>2. Perfect blends to match every mood<br/><br/>3. Crafted for coffee lovers, by coffee lovers</p>",
+            "max_width": 300,
+            "content_weight": 400,
+            "content_font_size": 24,
+            "content_color": "#996c41"
+          }
+        }
+      },
+      "block_order": [
+        "text_j4pFyF",
+        "c_collection_piLrgP",
+        "text_fkHxtD"
+      ],
+      "name": "Custom Image Banner",
+      "settings": {
+        "img_1": "shopify://shop_images/Mask_group.png",
+        "img_1_color": "#002C40",
+        "img_2": "shopify://shop_images/aromatic-saffron-still-life-composition_1.png",
+        "img_2_color": "#F9F6F4",
+        "img_3": "shopify://shop_images/Group_6888.png"
+      }
+    },
+    "featured_collection_text_HMjCUt": {
+      "type": "featured-collection-text",
+      "name": "featured collection text",
+      "settings": {
+        "label": "Featured collection",
+        "title": "Signature Blends",
+        "description": "<p>Our most celebrated coffees, each with its own distinct character and story.</p>",
+        "label_font_size": 24,
+        "label_font_weight": "500",
+        "label_letter_spacing": 1,
+        "label_color": "#8f4520",
+        "title_font_size": 72,
+        "title_font_weight": "500",
+        "title_line_height": 1,
+        "title_color": "#0a212f",
+        "description_font_size": 25,
+        "description_line_height": 1,
+        "description_color": "#0a212f",
+        "description_max_width": 100,
+        "content_max_width": 800,
+        "spacing_between_elements": 10,
+        "section_padding_top": 100,
+        "section_padding_bottom": 100,
+        "background_color": "#ffffff",
+        "desktop_width_percent": 50
+      }
+    },
+    "c_featured_product_zUUaEg": {
+      "type": "c-featured-product",
+      "name": "Custom featured Product",
+      "settings": {
+        "product": "turmeric-saffron-coffee",
+        "swap_img_info": true,
+        "image": "shopify://shop_images/Rectangle_34.png",
+        "bg_color": "#8f4520",
+        "btn_text": "Order Now",
+        "btn_link": "",
+        "padding_top": 180,
+        "padding_bottom": 180
+      }
+    },
+    "c_featured_product_43wkyL": {
+      "type": "c-featured-product",
+      "name": "Custom featured Product",
+      "settings": {
+        "product": "turmeric-saffron-coffee-copy",
+        "swap_img_info": false,
+        "image": "shopify://shop_images/Rectangle_34_1.png",
+        "bg_color": "#2d5298",
+        "btn_text": "Order Now",
+        "btn_link": "",
+        "padding_top": 180,
+        "padding_bottom": 180
+      }
+    },
+    "c_featured_product_RQctgt": {
+      "type": "c-featured-product",
+      "name": "Custom featured Product",
+      "settings": {
+        "product": "turmeric-saffron-coffee-copy",
+        "swap_img_info": true,
+        "image": "shopify://shop_images/Rectangle_34_2.png",
+        "bg_color": "#0a212f",
+        "btn_text": "Order Now",
+        "btn_link": "",
+        "padding_top": 180,
+        "padding_bottom": 180
+      }
+    },
+    "favorite_r8Q8gX": {
+      "type": "favorite",
+      "name": "Favorite",
+      "settings": {
+        "title": "Choose your favorite Coffee bag",
+        "content": "Discover our range of coffee bags and choose the one that matches your taste. From bold and strong to smooth and balanced, there’s a perfect bag for every coffee lover. Pick your favorite and make every cup special.",
+        "btn_text": "Order Now",
+        "btn_link": "",
+        "img": "shopify://shop_images/image_3.png",
+        "padding_top": 100,
+        "padding_bottom": 530
+      }
+    },
+    "c_story_section_3BE3Bh": {
+      "type": "c-story-section",
+      "blocks": {
+        "block_whMgJB": {
+          "type": "block",
+          "settings": {
+            "label": "Blue Chips Story",
+            "title": "Artisan-Roasted Coffe Blends From Los Angeles",
+            "content": "At Blue Chips Kosher Coffee, we specialize in blending tradition with purpose, bringing our customers a delightful range of herbal and liquor-infused coffee. As a fine coffee e-commerce shop, we cater to all coffee enthusiasts throughout the United States, delivering expertly crafted brews that promise both taste and health benefits.",
+            "icon_1": "shopify://shop_images/Vector.png",
+            "icon_2": "shopify://shop_images/Vector_1.png",
+            "icon_3": "shopify://shop_images/Vector_1.png",
+            "img": "shopify://shop_images/image_1.png"
+          }
+        },
+        "block_DzPa8Y": {
+          "type": "block",
+          "settings": {
+            "label": "Blue Chips Story",
+            "title": "Artisan-Roasted Coffe Blends From Los Angeles",
+            "content": "At Blue Chips Kosher Coffee, we specialize in blending tradition with purpose, bringing our customers a delightful range of herbal and liquor-infused coffee. As a fine coffee e-commerce shop, we cater to all coffee enthusiasts throughout the United States, delivering expertly crafted brews that promise both taste and health benefits.",
+            "icon_1": "shopify://shop_images/Vector.png",
+            "icon_2": "shopify://shop_images/Vector_1.png",
+            "icon_3": "shopify://shop_images/Vector_1.png",
+            "img": "shopify://shop_images/image_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "block_whMgJB",
+        "block_DzPa8Y"
+      ],
+      "name": "Story Section",
+      "settings": {
+        "background": "#8F4520",
+        "padding_top": 270,
+        "padding_bottom": 270
+      }
+    },
+    "video_h9zTVB": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "cover_image": "shopify://shop_images/Rectangle_34624652.png",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_blog_GVHjhC": {
+      "type": "featured-blog",
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "blog": "recent-blogs",
+        "post_limit": 6,
+        "heading": "Recent Blogs",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 76,
+        "padding_bottom": 76
+      }
+    },
+    "contact_us_section_Cx6e37": {
+      "type": "contact-us-section",
+      "name": "Contact us",
+      "settings": {
+        "title": "Let’s Talk Coffee",
+        "content": "Questions, compliments, or curious about our infusions? We’d love to hear from you! Our team is ready to chat, consult, and guide your next sip.",
+        "btn_text": "Contact us today",
+        "btn_link": "",
+        "img": "shopify://shop_images/Adobe_Express_-_file_13_1.png",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "c_image_banner_xzQyiN",
+    "featured_collection_text_HMjCUt",
+    "c_featured_product_zUUaEg",
+    "c_featured_product_43wkyL",
+    "c_featured_product_RQctgt",
+    "favorite_r8Q8gX",
+    "c_story_section_3BE3Bh",
+    "video_h9zTVB",
+    "featured_blog_GVHjhC",
+    "contact_us_section_Cx6e37"
+  ]
+}

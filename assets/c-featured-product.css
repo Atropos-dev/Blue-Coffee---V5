@@ -1,0 +1,105 @@
+.c-featured-product--container {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 0 190px;
+    height: 100vh;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info-title {
+    font-family: Funnel Display;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+    padding-bottom: 14px;
+}
+
+.product-info-review {
+    padding-bottom: 17px;
+}
+
+.product-info-description {
+    font-family: Minavora;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    color: white;
+    padding-bottom: 25px;
+}
+
+.product-info-description p {
+    margin: 0;
+}
+
+.product-info-btn a {
+    font-family: Minavora;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: white;
+    text-decoration: none;
+}
+
+.product-info-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 17.5px 10px;
+    border-bottom: 2px solid white;
+    width: fit-content;
+}
+
+.c-featured-product {
+    padding: 0 !important;
+}
+
+@media (max-width: 750px) {
+    .c-featured-product--container {
+        gap: 20px;
+        height: auto;
+    }
+    .c-featured-product--container .product-media {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .c-featured-product--container .product-media img {
+        width: 50%;
+    }
+    .c-featured-product {
+        padding: 20px 0 !important;
+    }
+    .product-info-title {
+        font-size: 24px;
+        text-align: center;
+    }
+    .product-info-review {
+        text-align: center;
+        padding-bottom: 5px;
+    }
+    .product-info-description {
+        font-size: 12px;
+        padding-bottom: 12px;
+    }
+    .product-info-btn a {
+        font-size: 13px;
+    }
+    .product-info-btn {
+        padding: 10px 5px;
+    }
+}

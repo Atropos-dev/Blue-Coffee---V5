@@ -1,0 +1,30 @@
+{{ 'blog-post-hero-banner.css' | asset_url | stylesheet_tag }}
+
+
+<div class="blog-post-hero-banner">
+    <div class="blog-post-hero-banner__container page-width">
+        {%  include "Breadcrumbs" %}
+        <h1
+            class="article-template__title"
+          >
+            {{ article.title | escape }}
+          </h1>
+    </div>
+</div>
+{% schema %}
+    {
+        "name": "blog post hero banner",
+        "class": "section",
+        "settings": [
+        
+        ],
+        "presets": [
+          {
+            "name": "Blog Post Hero Banner",
+            "settings": {
+              
+            }
+          }
+        ]
+    }
+{% endschema %}

@@ -1,0 +1,33 @@
+.featured-product-text--main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: auto;
+    text-align: center;
+}
+.featured-product-text--main .title {
+    margin: 0;
+    font-family: Funnel Display;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #8F4520;
+}
+.featured-product-text--main .sub_title {
+    color: #0A212F;
+    font-family: Funnel Display;
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 100%;
+    text-align: center;
+}
+.featured-product-text--main .content {
+    font-family: Funnel Display;
+    font-weight: 300;
+    font-size: 25px;
+    line-height: 100%;
+    text-align: center;
+    color: #0A212F;
+}

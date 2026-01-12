@@ -1,0 +1,132 @@
+{{ 'c-favorite.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+.section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+}
+.favorite-img {
+    top: calc(100% - {{ section.settings.padding_bottom }}px + 36px);
+}
+@media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+}
+@media (max-width: 750px) {
+  .section-{{ section.id }}-padding {
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.3 | round: 0 }}px;
+  }
+  .favorite-img {
+    top: calc(100% - {{ section.settings.padding_bottom | times: 0.3 }}px + 36px);
+    left: 0;
+  }
+  .favorite-img img {
+    padding: 0 10px
+  }
+}
+{% endstyle %}
+
+<div class="favorite">
+    <div class="favorite--container section-{{ section.id }}-padding page-width">
+        {% if section.settings.title !=blank %}
+        <span class="favorite-title">{{ section.settings.title }}</span>
+        {% endif %}
+        {% if section.settings.content !=blank %}
+        <span class="favorite-content">{{ section.settings.content }}</span>
+        {% endif %}
+        {% if section.settings.btn_text %}
+        <div class="favorite-btn">
+            <a href="{{ section.settings.btn_link }}">{{ section.settings.btn_text }}</a>
+        </div>
+        {% endif %}
+        <div class="favorite-img">
+            <img
+            src="{{ section.settings.img | image_url: width: 1000 }}"
+            alt="{{ section.settings.img .alt | escape }}"
+            width="100%"
+            height="auto"
+            loading="lazy"
+          >
+        </div>
+    </div>
+</div>
+
+{% schema %}
+    {
+        "name": "section",
+        "class": "section",
+        "settings": [
+            {
+              "type": "header",
+              "content": "Content"
+            },
+            {
+              "type": "text",
+              "id": "title",
+              "label": "Title"
+            },
+            {
+              "type": "text",
+              "id": "content",
+              "label": "Content"
+            },
+            {
+              "type": "header",
+              "content": "Button"
+            },
+            {
+              "type": "text",
+              "id": "btn_text",
+              "label": "Button Text"
+            },
+            {
+              "type": "url",
+              "id": "btn_link",
+              "label": "Button Url"
+            },
+            {
+              "type": "header",
+              "content": "Image"
+            },
+            {
+              "type": "image_picker",
+              "id": "img",
+              "label": "Image"
+            },
+            {
+              "type": "header",
+              "content": "Padding"
+            },
+            {
+            "type": "range",
+            "id": "padding_top",
+            "min": 0,
+            "max": 200,
+            "step": 4,
+            "unit": "px",
+            "label": "t:sections.all.padding.padding_top",
+            "default": 36
+            },
+            {
+            "type": "range",
+            "id": "padding_bottom",
+            "min": 0,
+            "max": 600,
+            "step": 10,
+            "unit": "px",
+            "label": "t:sections.all.padding.padding_bottom",
+            "default": 530
+            }
+        ],
+        "presets": [
+          {
+            "name": "Favorite",
+            "settings": {
+              
+            }
+          }
+        ],
+    }
+{% endschema %}

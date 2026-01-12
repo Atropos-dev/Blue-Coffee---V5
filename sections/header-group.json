@@ -1,0 +1,67 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "marquee_9wMQVk": {
+      "type": "marquee",
+      "blocks": {
+        "text_Lmj3X4": {
+          "type": "text",
+          "settings": {
+            "text": "📦 Free Shipping on Orders Over $40!"
+          }
+        },
+        "text_Yb8kDP": {
+          "type": "text",
+          "settings": {
+            "text": "☕️ Stock your favorite liquor-infused blends."
+          }
+        }
+      },
+      "block_order": [
+        "text_Lmj3X4",
+        "text_Yb8kDP"
+      ],
+      "name": "Infinite Marquee",
+      "settings": {
+        "bg": "#6D2500",
+        "text_color": "#ffffff"
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo": "shopify://shop_images/Group_2019.png",
+        "logo_position": "middle-left",
+        "mobile_logo_position": "center",
+        "menu": "header",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "enable_customer_avatar": false,
+        "btn_text": "Order Coffee",
+        "btn_link": "#",
+        "margin_bottom": 0,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    }
+  },
+  "order": [
+    "marquee_9wMQVk",
+    "header"
+  ]
+}

@@ -1,0 +1,163 @@
+
+{{ 'main-product-details-tap.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.5 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.5 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="main-product-details-tab">
+  <div class="main-product-details-tab__container page-width section-{{ section.id }}-padding ">
+    {%- assign details = product.metafields.custom.product_details.value -%}
+    <!-- Tabs -->
+    <div class="product-tabs" role="tablist" aria-label="Product details tabs">
+      <button class="product-tabs__button is-active"
+              type="button"
+              data-tab="Details"
+              role="tab"
+              aria-selected="true"
+              aria-controls="Details">
+        Details
+      </button>
+      <button class="product-tabs__button"
+              type="button"
+              data-tab="Flavor"
+              role="tab"
+              aria-selected="false"
+              aria-controls="Flavor">
+        Flavor & Roast
+      </button>
+    </div>
+
+    <!-- Tab: Details -->
+    <div id="Details" class="product-tab-panel is-active" role="tabpanel">
+      <span class="title">Product Details</span>
+
+      {% if details != blank %}
+        <script>console.log("details==>", {{ details | json}})</script>
+
+        <div class="content">
+        {%- assign fields = 'origin,harvest,altitude,roast_date,variety,certification,process,weight' | split: ',' -%}
+        {%- for field_key in fields -%}
+          {%- assign field_value = details[field_key] -%}
+          {%- if field_value != blank -%}
+            <div class="item">
+              <span class="subtitle">{{ field_key | capitalize | replace: '_', ' ' | escape }}</span>
+              <span class="text">{{ field_value }}</span>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {% else %}
+        <p>No product details found.</p>
+      {% endif %}
+    </div>
+
+    <!-- Tab: Flavor -->
+    <div id="Flavor" class="product-tab-panel" role="tabpanel" hidden>
+      <p>Flavor & Roast content here...</p>
+    </div>
+
+  </div>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const tabsRoot = document.querySelector(".main-product-details-tab");
+  if (!tabsRoot) return;
+
+  const tabButtons = tabsRoot.querySelectorAll(".product-tabs__button");
+  const tabPanels = tabsRoot.querySelectorAll(".product-tab-panel");
+
+  tabButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.dataset.tab;
+
+      // Update buttons
+      tabButtons.forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle("is-active", isActive);
+        b.setAttribute("aria-selected", isActive ? "true" : "false");
+      });
+
+      // Update panels
+      tabPanels.forEach((panel) => {
+        const isActive = panel.id === targetId;
+        panel.classList.toggle("is-active", isActive);
+        panel.hidden = !isActive;
+        if (isActive) panel.focus(); // Accessibility
+      });
+    });
+
+    // ✅ FIX: Keyboard support
+    btn.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        btn.click();
+      }
+    });
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "Product Information Tabs",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "metafield_namespace",
+      "label": "Metafield Namespace",
+      "default": "my_fields",
+      "info": "Namespace for product_details metafield (e.g. my_fields.product_details)"
+    },
+    {
+      "type": "text",
+      "id": "metafield_key",
+      "label": "Metafield Key",
+      "default": "product_details",
+      "info": "Key for the product details metafield"
+    },
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Information Tabs"
+    }
+  ]
+}
+{% endschema %}

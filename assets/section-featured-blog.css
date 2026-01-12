@@ -1,0 +1,133 @@
+.blog-placeholder-svg {
+    height: 100%;
+}
+
+@media screen and (min-width: 990px) {
+    .grid--1-col-desktop .article-card .card__content {
+        text-align: center;
+    }
+}
+
+.blog__title {
+    margin: 0;
+}
+
+.blog__posts.articles-wrapper {
+    margin-bottom: 1rem;
+}
+
+@media screen and (min-width: 990px) {
+    .blog__posts.articles-wrapper {
+        margin-bottom: 0;
+    }
+}
+
+.blog__posts.articles-wrapper .article {
+    scroll-snap-align: start;
+}
+
+@media screen and (max-width: 749px) {
+    .blog__post.article {
+        width: calc(100% - 3rem - var(--grid-mobile-horizontal-spacing));
+    }
+}
+
+.background-secondary .blog-placeholder__content {
+    background-color: rgb(var(--color-background));
+}
+
+.blog__posts .card-wrapper {
+    width: 100%;
+}
+
+.blog__button {
+    margin-top: 3rem;
+}
+
+@media screen and (min-width: 750px) {
+    .blog__button {
+        margin-top: 5rem;
+    }
+}
+
+
+/* check for flexbox gap in older Safari versions */
+
+@supports not (inset: 10px) {
+    @media screen and (min-width: 750px) {
+        .blog__posts .article + .article {
+            margin-left: var(--grid-desktop-horizontal-spacing);
+        }
+    }
+}
+
+.blog-articl-title {
+    font-family: Minavora;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    vertical-align: middle;
+    color: #0A212F;
+}
+
+.blog__title.inline-richtext {
+    font-family: Minavora;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.5;
+    vertical-align: middle;
+    color: #0A212F;
+}
+
+.blog__post.grid__item {
+    border: 1px solid;
+    border-radius: 10px;
+    border-color: #0A212F1A;
+}
+
+.card__inner {
+    border-radius: 10px;
+}
+
+.card__inner .article-card__image-wrapper.card__media {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.article-card__image-wrapper.card__media img {
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.article-read-now--btn-text {
+    font-family: Minavora;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    vertical-align: middle;
+    color: #0A212F;
+}
+
+.article-read-now--btn {
+    width: fit-content;
+}
+
+.article-read-now--btn a {
+    text-decoration: none !important;
+    padding: 8.5px 10px;
+    border-bottom: 2px solid #0A212F;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.article-read-now--btn svg path {
+    fill: #0A212F;
+}
+
+@media (max-width: 750px) {
+    .blog__title.inline-richtext {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,75 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand_information_UrUQat": {
+          "type": "brand_information",
+          "settings": {
+            "show_social": false
+          }
+        },
+        "contact_xFMV3h": {
+          "type": "contact",
+          "settings": {
+            "title": "Contact Us",
+            "icon_1": "shopify://shop_images/Vector_dce664f8-c6a0-49a4-b4e4-19a4b47ffd7f.png",
+            "text_1": "818) 933-1736",
+            "icon_2": "shopify://shop_images/Subtract.png",
+            "text_2": "contact@bluechipskoshercoffee.com",
+            "icon_3": "shopify://shop_images/Vector_1_4dfea6e8-4202-4b14-8ef6-374e51fae1e9.png",
+            "text_3": "All over United States"
+          }
+        },
+        "link_list_FEARKm": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Pages",
+            "menu": "pages"
+          }
+        },
+        "link_list_kVVcAX": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Our Products",
+            "menu": "our-products"
+          }
+        }
+      },
+      "block_order": [
+        "brand_information_UrUQat",
+        "contact_xFMV3h",
+        "link_list_FEARKm",
+        "link_list_kVVcAX"
+      ],
+      "settings": {
+        "color_scheme": "scheme-6ecc8b07-a20f-4fbe-ac2e-5004aa1b9154",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": false,
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

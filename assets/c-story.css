@@ -1,0 +1,108 @@
+.c-story-section--container .item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.c-story-item-left {
+    max-width: 375px;
+}
+
+.c-story-item-left .item-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 67px;
+}
+
+.c-story-item-left .item-text .label {
+    font-family: Zilla Slab;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+}
+
+.c-story-item-left .item-text .title {
+    font-family: Funnel Display;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 30px;
+    line-height: 1.5;
+    letter-spacing: 0%;
+    color: white;
+    margin: 0;
+}
+
+.c-story-item-left .item-text .content {
+    font-family: Minavora;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    vertical-align: middle;
+    color: white;
+}
+
+.c-story-item-left .item-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.c-story-section .swiper-button-next,
+.c-story-section .swiper-button-prev {
+    color: transparent;
+    width: 70px;
+    height: 70px;
+}
+
+@media (max-width: 750px) {
+    .c-story-section--container .item {
+        flex-direction: column-reverse;
+    }
+    .c-story-section .swiper-button-next,
+    .c-story-section .swiper-button-prev {
+        display: none;
+    }
+    .c-story-item-right,
+    .c-story-item-right img {
+        width: 75%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .c-story-section--container .item {
+        gap: 20px;
+    }
+    .c-story-item-left .item-text {
+        gap: 10px;
+    }
+    .c-story-item-left .item-text .label {
+        text-align: center;
+    }
+    .c-story-item-left .item-text .title {
+        font-size: 24px;
+        line-height: 1;
+        text-align: center;
+    }
+    .c-story-item-left .item-text .content {
+        font-size: 13px;
+        text-align: center;
+    }
+    .c-story-item-left .item-text {
+        margin-bottom: 20px;
+    }
+    .c-story-item-left .item-icons img {
+        width: 50px;
+    }
+    .c-story-item-left .item-icons {
+        justify-content: center;
+        gap: 30px;
+    }
+}
